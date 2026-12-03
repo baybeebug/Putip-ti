@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For my Putipūti</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a0f24;--deep:#3a0816;--rose:#8c1c3c;--cream:#fff6f2;--blush:#f3c9d1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(ellipse at top,var(--rose) 0%,var(--wine) 45%,var(--deep) 100%) fixed;color:var(--cream);font-family:'Nunito',Georgia,sans-serif;overflow-x:hidden;line-height:1.7}
+h1,h2,.script{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600}
+section{position:relative;z-index:2;max-width:640px;margin:0 auto;padding:56px 22px;text-align:center}
+h1{font-size:clamp(3rem,13vw,5.5rem);line-height:1.05;margin:0 0 12px}
+h2{font-size:2rem;margin:0 0 14px}
+.sub{color:var(--blush);font-size:1.1rem}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.fall{position:absolute;top:-60px;width:34px;height:34px;opacity:.85;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+#gate{position:fixed;inset:0;z-index:50;background:var(--deep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;transition:opacity 1.2s}
+#gate.gone{opacity:0;pointer-events:none}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:14px 30px;background:var(--cream);color:var(--wine);font-weight:600;font-size:1.05rem;box-shadow:0 6px 24px #0006;transition:transform .2s}
+button:hover{transform:scale(1.05)}
+button:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+.bouquet{width:min(300px,70vw);height:auto}
+.words{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.words span{border:1px solid var(--blush);border-radius:999px;padding:7px 16px;background:#ffffff12;font-size:1rem}
+.voice{background:#ffffff14;border:1px solid #f3c9d155;border-radius:20px;padding:16px;margin:14px 0}
+.voice p{margin:0 0 8px;font-size:1.05rem}
+audio{width:100%}
+.empty{color:var(--blush);font-size:.95rem;font-style:italic}
+.stage{display:flex;justify-content:center;align-items:flex-end;gap:70px;height:250px;margin:10px 0 22px;transition:gap .3s}
+.girl{width:120px;height:240px;overflow:visible;transition:transform 1.6s cubic-bezier(.5,0,.2,1)}
+.arm{transition:transform 1.4s cubic-bezier(.5,0,.2,1) .3s;transform-box:fill-box}
+#a .arm{transform-origin:50% 0}
+.hugging #a{transform:translateX(66px) rotate(3deg);z-index:3}
+.hugging #b{transform:translateX(-66px) rotate(-3deg);z-index:2}.girl{transform-origin:50% 100%;position:relative}.hugging .girl{animation:sq 2.8s ease-in-out 2s infin
